@@ -1,0 +1,83 @@
+TYPES OF OPERATORS IN C
+Arithmetic Operators
+
+Used to perform mathematical operations.
+| Operator | Description         | Example |
+| -------- | ------------------- | ------- |
+| `+`      | Addition            | `a + b` |
+| `-`      | Subtraction         | `a - b` |
+| `*`      | Multiplication      | `a * b` |
+| `/`      | Division            | `a / b` |
+| `%`      | Modulus (remainder) | `a % b` |
+Example in code:
+int a = 10, b = 3;
+printf("%d", a + b);  // Output: 13
+2. Relational Operators
+
+Used to compare two values.
+Result is either true (1) or false (0).
+| Operator | Description              | Example  |
+| -------- | ------------------------ | -------- |
+| `==`     | Equal to                 | `a == b` |
+| `!=`     | Not equal to             | `a != b` |
+| `>`      | Greater than             | `a > b`  |
+| `<`      | Less than                | `a < b`  |
+| `>=`     | Greater than or equal to | `a >= b` |
+| `<=`     | Less than or equal to    | `a <= b` |
+| Operator | Description              | Example  |
+| -------- | ------------------------ | -------- |
+| `==`     | Equal to                 | `a == b` |
+| `!=`     | Not equal to             | `a != b` |
+| `>`      | Greater than             | `a > b`  |
+| `<`      | Less than                | `a < b`  |
+| `>=`     | Greater than or equal to | `a >= b` |
+| `<=`     | Less than or equal to    | `a <= b` |
+3. Logical Operators
+
+Used to combine multiple conditions.
+| Operator | Description | Example              |            |          |   |          |
+| -------- | ----------- | -------------------- | ---------- | -------- | - | -------- |
+| `&&`     | Logical AND | `(a > b) && (a > c)` |            |          |   |          |
+| `        |             | `                    | Logical OR | `(a > b) |   | (a > c)` |
+| `!`      | Logical NOT | `!(a > b)`           |            |          |   |          |
+4. Assignment Operators
+
+Used to assign values to variables.
+| Operator | Description             | Example                  |
+| -------- | ----------------------- | ------------------------ |
+| `=`      | Assigns value           | `a = 5`                  |
+| `+=`     | Adds then assigns       | `a += 5;` → `a = a + 5;` |
+| `-=`     | Subtracts then assigns  | `a -= 5;`                |
+| `*=`     | Multiplies then assigns | `a *= 5;`                |
+| `/=`     | Divides then assigns    | `a /= 5;`                |
+5. Increment / Decrement Operators
+
+Used to increase or decrease the value of a variable by 1.
+| Operator | Description | Example        |
+| -------- | ----------- | -------------- |
+| `++`     | Increment   | `a++` or `++a` |
+| `--`     | Decrement   | `a--` or `--a` |
+6. Bitwise Operators
+
+Used to perform operations on bits (binary data).
+| Operator | Description | Example    |    |    |
+| -------- | ----------- | ---------- | -- | -- |
+| `&`      | Bitwise AND | `a & b`    |    |    |
+| `        | `           | Bitwise OR | `a | b` |
+| `^`      | Bitwise XOR | `a ^ b`    |    |    |
+| `~`      | Bitwise NOT | `~a`       |    |    |
+| `<<`     | Left shift  | `a << 1`   |    |    |
+| `>>`     | Right shift | `a >> 1`   |    |    |
+7. Conditional (Ternary) Operator
+
+A shorthand for if-else statements.
+(condition) ? expression1 : expression2;
+int a = 10, b = 20;
+int max = (a > b) ? a : b;  // max = 20
+8. Special Operators
+Operator	Description	Example
+| Operator   | Description                | Example       |
+| ---------- | -------------------------- | ------------- |
+| `sizeof()` | Gives size of a data type  | `sizeof(int)` |
+| `&`        | Address of operator        | `&a`          |
+| `*`        | Pointer (value at address) | `*ptr`        |
